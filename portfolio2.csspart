@@ -1,0 +1,369 @@
+/* Google Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #212529;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Reusable Yellow Button */
+.btn-yellow, .to.hire {
+    background-color: #ffb742;
+    color: #1c1c1e;
+    border: none;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-yellow:hover, .to.hire:hover {
+    background-color: #fb8c00;
+}
+
+/* 1. Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+}
+
+.navbar h3 {
+    color: #ffb742;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.navbar nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: #ffb742;
+}
+
+/* 2. Hero Section */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px 60px;
+}
+
+.hero h3 {
+    font-size: 26px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.hero h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.hero h4 {
+    font-size: 15px;
+    color: #cccccc;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+/* Circular Logo Badge */
+.hero-logo {
+    width: 140px;
+    height: 140px;
+    border: 4px solid #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    box-shadow: 0 0 0 8px #212529, 0 0 0 12px #ffffff;
+}
+
+/* 3. Experience Cards */
+.experience {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px 80px;
+    flex-wrap: wrap;
+}
+
+.exp-card {
+    background-color: #292b2e;
+    flex: 1;
+    min-width: 260px;
+    padding: 28px 32px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid transparent;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.exp-card:hover {
+    border-color: #ffb742;
+    transform: translateY(-4px);
+}
+
+.exp-card h3 {
+    color: #ffb742;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.exp-card p {
+    color: #e0e0e0;
+    font-size: 14px;
+    text-transform: capitalize;
+    margin-top: 4px;
+}
+
+/* 4. About Section */
+.about-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 80px 80px;
+}
+
+.abt-img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.abt-img img {
+    width: 100%;
+    max-width: 340px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.about-text {
+    flex: 1.5;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #ffb742;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.about-text p {
+    color: #bbbbbb;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+/* 5. Skills Section */
+/* Targets the section right after .about-section */
+.about-section + section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 60px 80px 100px;
+}
+
+.skills-text {
+    flex: 1;
+}
+
+.skills-text h3 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin-bottom: 14px;
+}
+
+.skills-text h5 {
+    color: #bbbbbb;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 24px;
+}
+
+.Skills-icon {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: flex-end;
+}
+
+.icon-box {
+    background-color: #292b2e;
+    color: #ffffff;
+    min-width: 75px;
+    height: 75px;
+    padding: 0 14px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.icon-box:hover {
+    border-color: #ffb742;
+    color: #ffb742;
+}
+
+/* 6. Start a Project Banner */
+.target {
+    background-color: #ffb742;
+    color: #1c1c1e;
+    margin: 0 80px;
+    padding: 36px 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    position: relative;
+    z-index: 2;
+    margin-bottom: -55px; /* Overlaps the footer top edge */
+}
+
+.target h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.target p {
+    font-size: 13px;
+    max-width: 360px;
+    font-weight: 500;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #1c1c1e;
+    border: 1.5px solid #1c1c1e;
+    padding: 10px 24px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+    background-color: #1c1c1e;
+    color: #ffb742;
+}
+
+/* 7. Footer */
+.footer {
+    background-color: #18181a;
+    padding: 110px 80px 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 180px;
+}
+
+.footer-col .logo {
+    color: #ffb742;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.footer-col h4 {
+    font-size: 16px;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.footer-col p {
+    color: #999999;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+    color: #999999;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #ffb742;
+}
+
+.footer-col input[type="email"] {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: #292b2e;
+    border: none;
+    border-radius: 25px;
+    color: #ffffff;
+    font-size: 13px;
+    outline: none;
+}
+
+/* Basic Mobile Responsiveness */
+@media (max-width: 900px) {
+    .navbar, .experience, .about-section, .about-section + section, .footer {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+    .about-section, .about-section + section, .target {
+        flex-direction: column;
+        text-align: center;
+    }
+    .Skills-icon {
+        justify-content: center;
+    }
+    .target {
+        margin: 0 24px -55px;
+    }
+}
